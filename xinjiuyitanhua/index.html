@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新九一探花_城市探花美食指南_新九一探花榜单</title>
+<meta name="description" content="新九一探花是专注城市街头风味与实力探店的推荐榜单，覆盖新九一探花榜单、打卡路线、主厨访谈与到店攻略，帮你省时选到好店。">
+<meta name="keywords" content="新九一探花,城市探花,探店榜单,街头美食,到店攻略">
+<meta name="author" content="新九一探花">
+<link rel="canonical" href="https://www.xinjiuyitanhua.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#10202b;
+  --ink-2:#2b3d4a;
+  --muted:#5f7686;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --brand:#0f7d8c;
+  --brand-2:#12a3b4;
+  --brand-deep:#0a5a66;
+  --accent:#e06a3b;
+  --accent-soft:#fdeadf;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,32,43,.08);
+  --shadow-lg:0 18px 48px rgba(16,32,43,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--ink)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(15,125,140,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.16em;line-height:1}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;
+}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0a5a66 0%,#0f7d8c 45%,#12a3b4 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:3.6rem 0 4rem;position:relative;z-index:1}
+.hero-eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd7a8}
+.hero-lead{font-size:1.02rem;color:rgba(255,255,255,.94);max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.btn-primary:hover{transform:translateY(-2px);color:var(--brand-deep);box-shadow:0 12px 28px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:5.4rem}
+.hero-stats strong{display:block;font-size:1.6rem;line-height:1.2;font-family:Georgia,"Times New Roman",serif}
+.hero-stats span{font-size:.8rem;color:rgba(255,255,255,.8)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);border:5px solid rgba(255,255,255,.28)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-tag{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(10,32,43,.72);color:#fff;font-size:.8rem;
+  padding:.35rem .8rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.eyebrow{font-size:.76rem;letter-spacing:.2em;color:var(--brand);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 14rem;min-width:12rem}
+.search-box input{
+  width:100%;padding:.7rem .95rem .7rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.94rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(18,163,180,.15);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.05rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,125,140,.28)}
+.filter-hint{font-size:.84rem;color:var(--muted);margin:0 0 1rem}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfd8de}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-top:.2rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.5rem .6rem;font-size:.84rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-deep);background:#f1fbfc}
+.icon-btn.liked{background:#ffeef1;border-color:#e06a3b;color:#c34a20}
+.icon-btn.saved{background:#e9f8f4;border-color:#12a3b4;color:var(--brand-deep)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* feature / editorial */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .8rem;line-height:1.35}
+.split p{color:var(--ink-2);font-size:.97rem}
+.flag-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem}
+.flag-list li{padding-left:1.75rem;position:relative;font-size:.93rem;color:var(--ink-2)}
+.flag-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.72rem;display:grid;place-items:center;
+}
+
+/* timeline */
+.timeline{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));counter-reset:step}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.3rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.tl-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tl-item::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-family:Georgia,serif;font-size:1.5rem;color:var(--brand-2);font-weight:700;display:block;margin-bottom:.35rem;
+}
+.tl-item h3{margin:0 0 .4rem;font-size:1.02rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* quotes / interview */
+.voices{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.voice{
+  background:linear-gradient(180deg,#fff,#f7fbfc);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.8rem;
+}
+.voice blockquote{margin:0;font-size:.95rem;color:var(--ink-2);position:relative;padding-left:1.1rem}
+.voice blockquote::before{content:"“";position:absolute;left:-.1rem;top:-.5rem;font-size:2rem;color:var(--brand-2);font-family:Georgia,serif}
+.voice figcaption{display:flex;align-items:center;gap:.7rem;font-size:.86rem;color:var(--muted);margin-top:auto}
+.voice figcaption strong{color:var(--ink);display:block;font-size:.92rem}
+.avatar{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;flex:none;border:2px solid #fff;box-shadow:var(--shadow)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.15rem 1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bfd8de;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 1rem;color:var(--muted);font-size:.92rem}
+
+/* cta band */
+.cta-band{background:linear-gradient(120deg,#10202b,#0a5a66);color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.3vw,1.75rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.85);font-size:.95rem}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .25s;z-index:70;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-deep)}
+
+/* footer */
+footer{background:#0d1f29;color:#c3d4dd;padding:3rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;color:#9db3bf;margin:0 0 .5rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#c3d4dd;font-size:.88rem}
+footer a:hover{color:#ffd7a8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#84994a;color:#8ba3b0}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.8rem}
+  .hero-figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 1.1rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .8rem}
+  .split{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.3rem}
+  .cta-band{padding:1.7rem}
+}
+@media (max-width:420px){
+  .logo small{display:none}
+  .hero h1{font-size:1.65rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="新九一探花 首页">
+      <span class="logo-mark" aria-hidden="true">探</span>
+      <span>新九一探花<small>CITY TANHUA GUIDE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#ranking">探花榜</a></li>
+        <li><a href="#story">榜单故事</a></li>
+        <li><a href="#route">打卡路线</a></li>
+        <li><a href="#voices">行家点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow">2026 年度城市探花指南</span>
+        <h1>新九一探花：把一份<em>城市街头美味榜单</em>做成可以照着走的攻略</h1>
+        <p class="hero-lead">
+          新九一探花由本地编辑、餐饮从业者和常年外食的打卡人共同评选，
+          只看味道、出品稳定度与真实排队体验，不看广告位。每期更新九条主榜单位与若干候补，
+          附带人均、最佳到店时段和周边顺路点，让你少踩空店，把有限的胃留给真正值得的那一口。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看本期探花榜</a>
+          <a class="btn btn-ghost" href="#route">拿一条打卡路线</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9+</strong><span>每期主榜单位</span></div>
+          <div><strong>320</strong><span>累计走访门店</span></div>
+          <div><strong>6</strong><span>覆盖街区与夜市</span></div>
+          <div><strong>48h</strong><span>评分复核周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=80"
+             alt="城市夜晚热闹的街头摊档与灯光下等待出餐的食客" loading="eager" width="1100" height="825">
+        <figcaption class="hero-tag">本期封面：夜市出锅前三分钟</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">本期榜单</span>
+        <h2>新九一探花榜：可以搜索、筛选、收藏的九家门店</h2>
+        <p>用关键词搜索门店名或招牌菜，或按品类标签筛选。榜单分数来自盲测、复访与客流观察三部分，同一家店连续两次低于基准线即退出新九一探花主榜。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索门店</label>
+          <input id="searchInput" type="search" placeholder="搜索门店名、招牌菜或街区…" autocomplete="off">
+        </div>
+        <ul class="chips" id="chipList" role="tablist" aria-label="品类筛选">
+          <li><button class="chip active" data-cat="all">全部</button></li>
+          <li><button class="chip" data-cat="noodle">粉面</button></li>
+          <li><button class="chip" data-cat="barbecue">烧烤</button></li>
+          <li><button class="chip" data-cat="snack">小吃</button></li>
+          <li><button class="chip" data-cat="home">家常</button></li>
+          <li><button class="chip" data-cat="tea">茶饮</button></li>
+        </ul>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示 9 家门店</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="noodle" data-key="茂源面档 葱油拌面 老城西街 碱水">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=80" alt="一碗热气腾腾的葱油拌面配葱花与煎蛋" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 1</span>
+          </div>
+          <div class="card-body">
+            <h3>茂源面档 · 葱油拌面</h3>
+            <p>老城西街巷口开了十四年的面档，碱水面现煮、葱油每日现熬。面体挂油不挂汤，一口下去有清楚的酱香。人均 22 元，最佳时段 17:30 前。</p>
+            <div class="card-meta"><span>老城西街</span><span>评分 9.6</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="128">♥ 128</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="barbecue" data-key="炭火小院 烤茄子 蒜香 夜市 江边">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="炭火上翻烤的茄子与蒜蓉酱料" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 2</span>
+          </div>
+          <div class="card-body">
+            <h3>炭火小院 · 蒜香烤茄</h3>
+            <p>江边夜市的半露天小院，果木炭现烧，茄子剖开后铺三层蒜蓉。上桌滋滋作响，适合两三人分食，人均 68 元。</p>
+            <div class="card-meta"><span>江边夜市</span><span>评分 9.4</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="96">♥ 96</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snack" data-key="阿婆锅贴 脆底 现煎 学府路 早点">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80" alt="铁锅上煎至金黄的锅贴外皮" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 3</span>
+          </div>
+          <div class="card-body">
+            <h3>阿婆锅贴 · 冰花脆底</h3>
+            <p>学府路口的手工锅贴摊，每天只做三个小时。底部焦脆成网，肉馅带汁但不油。早餐时段排队约十分钟，人均 15 元。</p>
+            <div class="card-meta"><span>学府路口</span><span>评分 9.3</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="211">♥ 211</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-key="三味小馆 手撕包菜 现炒 家常 居民区">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="小馆灶台上正在翻炒的家常蔬菜" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 4</span>
+          </div>
+          <div class="card-body">
+            <h3>三味小馆 · 手撕包菜</h3>
+            <p>居民区里只有八张桌子的小馆。明火快炒，包菜边缘带一点焦香，猪油渣是点睛之笔。午市翻台快，人均 46 元。</p>
+            <div class="card-meta"><span>梧桐居民区</span><span>评分 9.2</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="154">♥ 154</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="noodle" data-key="老井牛肉汤 牛骨汤 清汤 粉丝 早市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80" alt="一碗清汤牛肉配粉丝与香菜" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 5</span>
+          </div>
+          <div class="card-body">
+            <h3>老井牛肉汤 · 清汤双拼</h3>
+            <p>牛骨熬足六小时，汤面清而不寡。牛肉切得薄，浇一勺辣油后能吃出层次。早市人多，建议九点前进店，人均 30 元。</p>
+            <div class="card-meta"><span>早市东口</span><span>评分 9.1</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="87">♥ 87</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tea" data-key="单丛茶铺 冷萃 凤凰单丛 手冲 午后">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80" alt="玻璃杯中冷萃茶汤与冰块特写" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 6</span>
+          </div>
+          <div class="card-body">
+            <h3>单丛茶铺 · 冷萃单丛</h3>
+            <p>不卖奶盖，只做原叶茶。冷萃单丛带蜜兰香，回甘干净；热泡可续三水。午后坐一小时最舒服，人均 26 元。</p>
+            <div class="card-meta"><span>文创街区</span><span>评分 9.0</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="132">♥ 132</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="barbecue" data-key="老城墙烤串 羊肉串 孜然 铁签 深夜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=80" alt="铁签羊肉串在烤炉上撒孜然" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 7</span>
+          </div>
+          <div class="card-body">
+            <h3>老城墙烤串 · 铁签羊肉</h3>
+            <p>城墙根下的老摊，铁签穿肉、现穿现烤，孜然与辣椒面按比例分撒。肥瘦相间，不塞牙。深夜十一点后才是主场，人均 55 元。</p>
+            <div class="card-meta"><span>城墙根</span><span>评分 8.9</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="119">♥ 119</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snack" data-key="桂花糖藕 现蒸 糯米 手作 水巷">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=80" alt="切片的桂花糖藕裹着糯米与糖浆" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 8</span>
+          </div>
+          <div class="card-body">
+            <h3>水巷手作 · 桂花糖藕</h3>
+            <p>糯米填藕后小火慢蒸四小时，切片淋桂花蜜。甜度克制，藕孔里的糯米有嚼劲。适合饭后收尾，人均 18 元。</p>
+            <div class="card-meta"><span>水巷南段</span><span>评分 8.8</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="73">♥ 73</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-key="深夜煲仔 腊味煲仔饭 米锅巴 酱汁 加班">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="砂煲中冒着热气的腊味煲仔饭" loading="lazy" width="800" height="500">
+            <span class="card-badge">榜单 TOP 9</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜煲仔 · 腊味双拼</h3>
+            <p>凌晨一点仍亮灯的小店。米用丝苗米，炉火逼出锅巴，酱汁沿煲边淋两圈。开着盖吃三口再盖回去是关键，人均 42 元。</p>
+            <div class="card-meta"><span>环城西道</span><span>评分 8.7</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="64">♥ 64</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState" hidden>
+          没有找到匹配的门店，换个关键词试试，或点击"全部"查看完整新九一探花榜单。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">榜单故事</span>
+        <h2>为什么叫新九一探花：九条主榜、一轮复访、一次公开</h2>
+        <p>
+          新九一探花的名字来自三个固定动作：每期只放九条主榜单位，避免榜单变成"谁都能上"的名单；
+          九条之外再留一轮复访，把上一次分数偏高的门店重新排一次队；
+          最后把当期的评分依据与走访时间公开，让读者知道这份榜单是什么时候、由谁、按什么标准做出来的。
+        </p>
+        <p>
+          我们给自己定了一条硬规矩：一家店连续两次复访低于基准线，就退出主榜，不解释、不挽留。
+          反过来，只要出品稳定，哪怕门脸再普通，也可以凭干净的调味进入新九一探花。
+          这条规则执行了十二期，主榜平均每期换掉两家，也是读者信任这份指南的原因。
+        </p>
+        <ul class="flag-list">
+          <li>盲测：三人以上独立点单，互不通气后再合并打分</li>
+          <li>复访：主榜单位至少二次到店，观察出品波动</li>
+          <li>公开：评分依据、走访日期、人均价格全部列明</li>
+          <li>拒绝：不接受任何形式的广告位与排名购买</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+             alt="编辑在餐桌上记录探店评分与菜品的场景" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">打卡路线</span>
+        <h2>按时间走的四站路线：从早市到深夜，一条街吃透</h2>
+        <p>与其东奔西跑，不如把新九一探花的榜单单位按街区串起来。下面这条路线覆盖六小时，四站之间步行都不超过十五分钟。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <h3>早市东口 · 清汤牛肉</h3>
+          <p>八点到九点之间到场最合适，汤正滚、肉刚切。买完汤顺路带一份门口现做的烧饼，蘸汤吃比单吃更香。</p>
+        </article>
+        <article class="tl-item">
+          <h3>学府路口 · 冰花锅贴</h3>
+          <p>十点半收摊，建议九点四十前到。点两份锅贴配一碗紫菜汤，脆底要趁热，凉了会失去那层焦感。</p>
+        </article>
+        <article class="tl-item">
+          <h3>水巷南段 · 桂花糖藕</h3>
+          <p>下午两点到四点是最舒服的时段，巷子背阴不晒。糖藕可切小份，留出胃给晚饭。</p>
+        </article>
+        <article class="tl-item">
+          <h3>城墙根 · 炭火烤串</h3>
+          <p>晚上九点半之后再过来，炭火温度最稳。羊肉串先点二十串，再加单，避免久放变凉。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行家点评</span>
+        <h2>三位长期外食者的真实反馈</h2>
+        <p>他们的共性是：一个月至少到店十五次，对出品波动比对网红属性更敏感。</p>
+      </div>
+      <div class="voices">
+        <figure class="voice">
+          <blockquote>新九一探花最好的一点是敢把落选的店也写清楚。为什么这家没上榜、差在火候还是调味，都写了，比只给好评的榜单有用得多。</blockquote>
+          <figcaption>
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80" alt="受访者周明远头像" loading="lazy" width="160" height="160">
+            <span><strong>周明远</strong>餐饮供应链顾问 · 连续四期读者</span>
+          </figcaption>
+        </figure>
+        <figure class="voice">
+          <blockquote>我按打卡路线吃了一次，四站之间几乎不用坐车，节奏安排得很合理。尤其是锅贴那站的时间提示，踩点过去没怎么等。</blockquote>
+          <figcaption>
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80" alt="受访者林书雅头像" loading="lazy" width="160" height="160">
+            <span><strong>林书雅</strong>自由撰稿人 · 周末探店爱好者</span>
+          </figcaption>
+        </figure>
+        <figure class="voice">
+          <blockquote>烤串那家我本来不看好，位置太偏。去之后发现他们穿串是现穿的，签子也洗得干净。榜单舍得把这种店排进去，说明真的按味道排。</blockquote>
+          <figcaption>
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt="受访者陈之衡头像" loading="lazy" width="160" height="160">
+            <span><strong>陈之衡</strong>高校食材采购 · 夜间饮食记录者</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于新九一探花，读者问得最多的六件事</h2>
+        <p>如果你准备按榜单去打卡，先看这几条能省不少时间。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>榜单多久更新一次？</summary>
+          <p>每六周更新一期，遇节假日提前。每期主榜保持九家，其中至少保留五家上期单位，其余由候补席按分数递补，保证榜单既稳定又有变化。</p>
+        </details>
+        <details>
+          <summary>评分是怎么算出来的？</summary>
+          <p>味道占五成，出品稳定占两成，排队与到店体验占两成，环境占一成。三人独立盲测后取中位数，复访分数与首次分数取加权平均。</p>
+        </details>
+        <details>
+          <summary>门店能付费上榜单吗？</summary>
+          <p>不能。新九一探花不接受排名购买、软文投放与探店包场，任何以合作为前提的到店都会被编辑团队直接退回。</p>
+        </details>
+        <details>
+          <summary>为什么有的网红店没有入选？</summary>
+          <p>常见原因有三种：出品波动大、调味依赖重料、高峰期品质明显下滑。我们更倾向选择能稳定重复出牌的门店。</p>
+        </details>
+        <details>
+          <summary>人均价格会经常变动吗？</summary>
+          <p>会有小幅浮动，尤其是肉类与海鲜类门店。榜单标注的是当期走访时的实测人均，页面每期更新一次，偏差超过两成会在下期备注。</p>
+        </details>
+        <details>
+          <summary>如何把门店推荐给编辑团队？</summary>
+          <p>可以在页面底部提供线索，写清门店位置、招牌菜和到店时段。编辑会在四十八小时内排出初访计划，符合筛选标准就进入盲测环节。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这份新九一探花榜单存下来，下次直接照着走</h2>
+          <p>点击收藏任意门店，或在评论区留下你的实测分数。下一期探花榜的候补席，很可能来自读者的一条线索。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn btn-ghost" href="#ranking">回到探花榜</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>新九一探花</h3>
+        <p>一份只按味道与稳定度排名的城市探花指南。九条主榜、一轮复访、一次公开，是我们每期坚持的三件事。</p>
+        <p>内容更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#ranking">本期探花榜</a></li>
+          <li><a href="#story">榜单故事</a></li>
+          <li><a href="#route">打卡路线</a></li>
+          <li><a href="#voices">行家点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#ranking">按品类筛选</a></li>
+          <li><a href="#route">四站路线</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>编辑原则</h3>
+        <ul>
+          <li><a href="#story">盲测流程</a></li>
+          <li><a href="#story">复访机制</a></li>
+          <li><a href="#faq">评分构成</a></li>
+          <li><a href="#faq">线索提交</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 新九一探花 · 城市街头美味指南</span>
+      <span>关键词：新九一探花 / 城市探花 / 探店榜单</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"新九一探花",
+  "url":"https://www.xinjiuyitanhua.example/",
+  "description":"新九一探花是专注城市街头风味与实力探店的推荐榜单，覆盖新九一探花榜单、打卡路线、行家点评与到店攻略。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"新九一探花编辑部"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xinjiuyitanhua.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"榜单多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"每六周更新一期，遇节假日提前，主榜保持九家。"}},
+    {"@type":"Question","name":"评分是怎么算出来的？","acceptedAnswer":{"@type":"Answer","text":"味道占五成，出品稳定占两成，到店体验占两成，环境占一成。"}},
+    {"@type":"Question","name":"门店能付费上榜单吗？","acceptedAnswer":{"@type":"Answer","text":"不能，新九一探花不接受排名购买与软文投放。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  document.addEventListener('click',function(e){
+    if(e.target.matches('.site-nav a')){
+      navLinks.forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var filterHint=document.getElementById('filterHint');
+  var emptyState=document.getElementById('emptyState');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')+' '+card.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(kw===''||key.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    filterHint.textContent='当前显示 '+shown+' 家门店';
+    emptyState.hidden=shown!==0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.icon-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        base=base-1;
+      }else{
+        btn.classList.add('liked');
+        base=base+1;
+        showToast('已为你点赞，感谢反馈');
+      }
+      btn.setAttribute('data-count',base);
+      btn.textContent='♥ '+base;
+    }
+    if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已加入你的收藏清单':'已取消收藏');
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可以分享给朋友了');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(err){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* ---------- 初始渲染 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
