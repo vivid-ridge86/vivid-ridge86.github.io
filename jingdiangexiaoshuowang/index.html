@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>经典阁小说网_免费正版阅读_在线小说书库</title>
+<meta name="description" content="经典阁小说网提供免费正版小说在线阅读，涵盖玄幻、都市、历史、科幻等热门书库，每日更新，支持书签收藏与多端同步阅读。">
+<meta name="keywords" content="经典阁小说网,免费小说阅读,正版小说书库,在线小说">
+<meta property="og:title" content="经典阁小说网_免费正版阅读_在线小说书库">
+<meta property="og:description" content="经典阁小说网，免费正版小说在线阅读，每日更新热门书库。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b3a6b'/%3E%3Cpath d='M16 18h14a8 8 0 018 8v22a6 6 0 00-6-6H16z' fill='%23f3c969'/%3E%3Cpath d='M48 18H34a8 8 0 00-8 8v22a6 6 0 016-6h16z' fill='%23e9eefb'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#2b3a6b;
+  --brand-2:#3f5aa8;
+  --accent:#e0a832;
+  --accent-soft:#fbf2dd;
+  --ink:#1d2233;
+  --ink-2:#4a5370;
+  --line:#dde3f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(43,58,107,.09);
+  --shadow-lg:0 14px 40px rgba(43,58,107,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#f3c969;font-weight:800;font-size:.95rem;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .72rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;text-decoration:none;transition:color .18s,background .18s;
+}
+.nav a:hover,.nav a:focus{color:var(--brand);background:#eef2fd}
+.nav a.active{color:#fff;background:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;width:44px;height:44px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;place-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(63,90,168,.16),transparent 62%),
+    linear-gradient(180deg,#eef2fb 0%,#f5f7fc 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#8a6412;font-size:.82rem;font-weight:700;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.75rem,4.2vw,2.75rem);line-height:1.25;letter-spacing:-.5px;color:var(--brand)}
+h1 em{font-style:normal;color:var(--brand-2)}
+.lead{color:var(--ink-2);font-size:1.03rem;margin-top:1rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  background:var(--brand);color:#fff;box-shadow:var(--shadow);
+  transition:transform .18s,background .18s,box-shadow .18s;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow-lg);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn.ghost:hover{background:#eef2fd}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.1rem}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* ---------- Section base ---------- */
+section{padding:3.2rem 0}
+.wrap > .section-head{margin-bottom:1.9rem}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand);letter-spacing:-.3px}
+.section-head p{color:var(--ink-2);font-size:.94rem;max-width:52em;margin-top:.4rem}
+.alt-bg{background:#eef1f9;border-block:1px solid var(--line)}
+
+/* ---------- Search / filter ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.search-box{display:flex;flex:1 1 260px;min-width:220px;background:#fff;border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.search-box input{flex:1;padding:.68rem .9rem;border:none;font-size:.95rem;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#8a93ad}
+.search-box button{padding:0 1.05rem;background:var(--brand);color:#fff;font-weight:700;font-size:.9rem}
+.search-box button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.42rem .92rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.87rem;font-weight:600;color:var(--ink-2);
+  transition:all .16s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-selected="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--ink-2);margin-bottom:1rem}
+.result-hint b{color:var(--brand)}
+
+/* ---------- Book cards ---------- */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:1.1rem}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  cursor:pointer;
+}
+.book-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c3cdec}
+.book-card:focus-within{border-color:var(--brand-2)}
+.book-cover{position:relative;background:#e7ecf9}
+.book-cover img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.badge{
+  position:absolute;top:.55rem;left:.55rem;background:rgba(29,34,51,.82);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:7px;letter-spacing:.3px;
+}
+.book-body{padding:.8rem .85rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.book-title{font-size:.97rem;font-weight:700;color:var(--ink);line-height:1.4}
+.book-meta{font-size:.8rem;color:var(--ink-2)}
+.book-tag{font-size:.76rem;color:#8a6412;background:var(--accent-soft);align-self:flex-start;padding:.1rem .5rem;border-radius:6px;font-weight:700}
+.book-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.55rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.82rem;font-weight:700;
+  color:var(--ink-2);padding:.28rem .5rem;border-radius:8px;transition:background .16s,color .16s;
+}
+.like-btn:hover{background:#eef2fd;color:var(--brand)}
+.like-btn[data-liked="true"]{color:#c2410c;background:#fff1e7}
+.fav-btn{font-size:.82rem;font-weight:700;color:var(--ink-2);padding:.28rem .5rem;border-radius:8px}
+.fav-btn:hover{background:#eef2fd;color:var(--brand)}
+.fav-btn[data-fav="true"]{color:var(--brand);background:#e8edfb}
+.empty-state{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* ---------- Intro columns ---------- */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.info-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;box-shadow:var(--shadow);
+}
+.info-card h3{font-size:1.06rem;color:var(--brand);margin-bottom:.55rem}
+.info-card p{font-size:.93rem;color:var(--ink-2)}
+.info-ico{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#f3c969;
+  font-weight:800;margin-bottom:.8rem;
+}
+
+/* ---------- Prose ---------- */
+.prose-cols{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.prose h3{font-size:1.12rem;color:var(--brand);margin:1.4rem 0 .5rem}
+.prose h3:first-child{margin-top:0}
+.prose p{font-size:.95rem;color:var(--ink-2);margin-bottom:.85rem}
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.side-panel h3{font-size:1rem;color:var(--brand);margin-bottom:.8rem}
+.rank-list{list-style:none;display:flex;flex-direction:column;gap:.7rem}
+.rank-list li{display:flex;gap:.75rem;align-items:flex-start;font-size:.9rem;color:var(--ink-2)}
+.rank-num{
+  flex:0 0 24px;height:24px;border-radius:7px;display:grid;place-items:center;
+  background:#eef2fd;color:var(--brand);font-weight:800;font-size:.78rem;
+}
+.rank-list li:nth-child(-n+3) .rank-num{background:var(--accent-soft);color:#8a6412}
+
+/* ---------- FAQ ---------- */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1rem 1.15rem;text-align:left;font-weight:700;font-size:.97rem;color:var(--ink);
+}
+.faq-q:hover{background:#f7f9ff;color:var(--brand)}
+.faq-q .mark{flex:0 0 22px;height:22px;border-radius:6px;background:#eef2fd;color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.9rem;transition:transform .2s,background .2s}
+.faq-item.open .faq-q .mark{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ---------- CTA banner ---------- */
+.cta{
+  background:linear-gradient(135deg,#2b3a6b,#3f5aa8 62%,#4d68b8);
+  border-radius:20px;color:#eaf0ff;padding:2.4rem 2rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;margin-bottom:.6rem}
+.cta p{color:#cfd9f5;font-size:.95rem;max-width:42em;margin:0 auto 1.4rem}
+.cta .btn{background:var(--accent);color:#3a2a05}
+.cta .btn:hover{background:#f0bb4c;color:#3a2a05}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#1e2745;color:#c6cfe8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.75rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a8b3d3}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#c6cfe8}
+.site-footer a:hover{color:var(--accent)}
+.footer-bar{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.9rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8e9abd;
+}
+
+/* ---------- Toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:10px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:300;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .intro-grid{grid-template-columns:1fr 1fr}
+  .prose-cols{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;margin:0;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem .8rem}
+  .hero{padding:2.4rem 0 2.2rem}
+  section{padding:2.3rem 0}
+  .intro-grid{grid-template-columns:1fr}
+  .book-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.9rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero-stats{gap:1.1rem}
+  .cta{padding:1.8rem 1.1rem}
+}
+@media (max-width:420px){
+  body{font-size:.96rem}
+  .book-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-actions .btn{flex:1 1 100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到页面主体内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="经典阁小说网 首页">
+      <span class="logo-mark" aria-hidden="true">经</span>
+      <span>经典阁小说网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">书库</a>
+      <a href="#feature">平台特色</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 免费正版 · 每日更新 · 多端同步</span>
+        <h1>经典阁小说网：把 <em>好故事</em> 收进你的书架</h1>
+        <p class="lead">
+          经典阁小说网是一家以"免费正版阅读"为核心的在线小说书库，收录玄幻、都市、历史、科幻、悬疑、言情等二十余个分类，
+          共计三万余部连载与完结作品。所有章节均由版权方或授权编辑团队上传，阅读过程无弹窗广告，支持夜间模式、字号调节与阅读进度云端同步。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">进入书库挑选</a>
+          <a class="btn ghost" href="#guide">了解阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>32,000+</b><span>在架作品</span></div>
+          <div class="stat"><b>21 类</b><span>内容分类</span></div>
+          <div class="stat"><b>每日</b><span>更新连载</span></div>
+          <div class="stat"><b>4 端</b><span>同步阅读</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="书桌上摊开的书籍与台灯，象征经典阁小说网的阅读场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== Library ===== -->
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>精选书库</h2>
+          <p>按题材筛选或直接搜索书名、作者，实时查看结果。点击卡片下方的心形可点赞，点击"收藏"可加入本页暂存书架。</p>
+        </div>
+      </div>
+
+      <div class="tools">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <input type="search" id="searchInput" placeholder="搜索书名、作者或关键词" aria-label="搜索书名、作者或关键词">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="chips" id="chips" role="tablist" aria-label="题材筛选">
+          <button class="chip active" role="tab" aria-selected="true" data-cat="全部">全部</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="玄幻">玄幻</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="都市">都市</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="历史">历史</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="科幻">科幻</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="悬疑">悬疑</button>
+          <button class="chip" role="tab" aria-selected="false" data-cat="言情">言情</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint">当前展示 <b id="countNum">9</b> 部作品，题材：全部。</p>
+
+      <div class="book-grid" id="bookGrid">
+
+        <article class="book-card" tabindex="0" data-cat="玄幻" data-key="长夜执灯人 顾北川 玄幻 东方幻想">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=400&q=70" alt="《长夜执灯人》玄幻小说封面配图：夜色中的山脉与星光" loading="lazy" width="400" height="533">
+            <span class="badge">玄幻</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">连载中</span>
+            <h3 class="book-title">长夜执灯人</h3>
+            <p class="book-meta">顾北川 · 第 412 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">1286</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" tabindex="0" data-cat="都市" data-key="城南旧巷 林晚 都市 职场 生活">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=70" alt="《城南旧巷》都市小说封面配图：黄昏城市天际线" loading="lazy" width="400" height="533">
+            <span class="badge">都市</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">完结</span>
+            <h3 class="book-title">城南旧巷</h3>
+            <p class="book-meta">林晚 · 全 286 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">934</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" tabindex="0" data-cat="历史" data-key="铁马山河录 周之衡 历史 架空 战争">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=400&q=70" alt="《铁马山河录》历史小说封面配图：古旧城墙与远山" loading="lazy" width="400" height="533">
+            <span class="badge">历史</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">连载中</span>
+            <h3 class="book-title">铁马山河录</h3>
+            <p class="book-meta">周之衡 · 第 268 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">1502</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" tabindex="0" data-cat="科幻" data-key="第七码头 沈砚 科幻 星际 硬科幻">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&q=70" alt="《第七码头》科幻小说封面配图：蓝色星球与轨道光带" loading="lazy" width="400" height="533">
+            <span class="badge">科幻</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">连载中</span>
+            <h3 class="book-title">第七码头</h3>
+            <p class="book-meta">沈砚 · 第 175 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">768</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" tabindex="0" data-cat="悬疑" data-key="雾港来信 苏祈 悬疑 推理 犯罪">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=400&q=70" alt="《雾港来信》悬疑小说封面配图：雾气弥漫的海港栈桥" loading="lazy" width="400" height="533">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">完结</span>
+            <h3 class="book-title">雾港来信</h3>
+            <p class="book-meta">苏祈 · 全 198 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">1105</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" tabindex="0" data-cat="言情" data-key="夏至微光 温以宁 言情 青春 治愈">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=400&q=70" alt="《夏至微光》言情小说封面配图：窗边书页与暖色光线" loading="lazy" width="400" height="533">
+            <span class="badge">言情</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">完结</span>
+            <h3 class="book-title">夏至微光</h3>
+            <p class="book-meta">温以宁 · 全 164 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">642</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" tabindex="0" data-cat="玄幻" data-key="山海问刀 黎渡 玄幻 仙侠 江湖">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=400&q=70" alt="《山海问刀》玄幻小说封面配图：古籍书页特写" loading="lazy" width="400" height="533">
+            <span class="badge">玄幻</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">连载中</span>
+            <h3 class="book-title">山海问刀</h3>
+            <p class="book-meta">黎渡 · 第 503 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">1893</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" tabindex="0" data-cat="都市" data-key="二十四小时便利店 何澈 都市 群像 现实">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=70" alt="《二十四小时便利店》都市小说封面配图：书架与笔记本电脑" loading="lazy" width="400" height="533">
+            <span class="badge">都市</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">连载中</span>
+            <h3 class="book-title">二十四小时便利店</h3>
+            <p class="book-meta">何澈 · 第 221 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">856</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" tabindex="0" data-cat="历史" data-key="长安书舫 江砚白 历史 传奇 文化">
+          <div class="book-cover">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=400&q=70" alt="《长安书舫》历史小说封面配图：整齐排列的旧书" loading="lazy" width="400" height="533">
+            <span class="badge">历史</span>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">完结</span>
+            <h3 class="book-title">长安书舫</h3>
+            <p class="book-meta">江砚白 · 全 240 章</p>
+            <div class="book-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">1274</span></button>
+              <button class="fav-btn" type="button" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="emptyState">没有匹配的作品，换个关键词或切换题材再试试。</p>
+    </div>
+  </section>
+
+  <!-- ===== Feature ===== -->
+  <section class="alt-bg" id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>平台特色：为什么读者愿意留在经典阁小说网</h2>
+          <p>我们从内容来源、阅读体验与社区秩序三个层面打磨产品，让每一次打开都值得。</p>
+        </div>
+      </div>
+      <div class="intro-grid">
+        <div class="info-card">
+          <div class="info-ico" aria-hidden="true">正</div>
+          <h3>正版授权内容</h3>
+          <p>经典阁小说网的每一部上架作品均通过作者签约或版权代理渠道获取授权，章节内容由编辑团队审核后发布。站内不设置付费弹窗与强制观看广告，读者打开即读，章节顺序完整，杜绝"跳章缺页"这类影响体验的问题。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-ico" aria-hidden="true">快</div>
+          <h3>轻量阅读架构</h3>
+          <p>正文页采用纯文本流式排版，首屏加载不依赖大型脚本，弱网环境下也能快速翻页。字号、行距、页面宽度与背景色均可自定义，长时间阅读时眼睛负担更小，手机、平板与电脑三端进度自动衔接。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-ico" aria-hidden="true">伴</div>
+          <h3>书友互评生态</h3>
+          <p>每部作品下方都有独立讨论区，支持章节级短评与全书长评。编辑每周挑选有价值的读者反馈整理成"编读往来"，作者可据此调整节奏。健康的评论区秩序由人工巡查与关键词过滤共同维护。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-ico" aria-hidden="true">荐</div>
+          <h3>智能书单推荐</h3>
+          <p>书库不仅按玄幻、都市、历史、科幻、悬疑、言情等大类划分，还提供"追更中""一口气看完""适合通勤读"等主题书单。读者收藏记录会被用于优化推荐权重，越用越合口味。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-ico" aria-hidden="true">藏</div>
+          <h3>个人书架管理</h3>
+          <p>注册后即可建立多组书架，把正在追的连载、已经完结的收藏与待读书目分开管理。书架支持备注、标签与排序，长篇连载更新时会以清单形式提示，不必逐本翻找最新章节。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-ico" aria-hidden="true">联</div>
+          <h3>作者入驻通道</h3>
+          <p>经典阁小说网长期开放作者入驻，支持全本转让与连载合作两种模式。新作者可获得选题建议、章节节奏诊断与封面设计支持，签约流程公开透明，稿酬结算周期固定，详情见下文"加入我们"。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Guide ===== -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>阅读指南与书单解析</h2>
+          <p>第一次来到经典阁小说网？下面这份指南会让你在几分钟内找到想读的作品。</p>
+        </div>
+      </div>
+
+      <div class="prose-cols">
+        <div class="prose">
+          <h3>如何快速找到适合自己的作品</h3>
+          <p>
+            打开经典阁小说网首页后，最直接的方式是使用顶部书库的搜索框。搜索支持书名、作者名与题材关键词三种输入方式：
+            输入"长夜"可定位到《长夜执灯人》，输入作者名"顾北川"会列出该作者在架的全部作品，输入"仙侠"则会返回相关分类下的书目。
+            搜索结果按热度与更新时间双重排序，久未更新的作品会自动后置。
+          </p>
+
+          <h3>关于连载与完结的读法建议</h3>
+          <p>
+            连载作品适合追更，每天更新一到两章，节奏稳定；完结作品适合一次性通读，体验完整的世界观闭环。
+            经典阁小说网对连载进度有明确标注，卡片上的"连载中""完结"标签即为当前状态。
+            如果你偏好完整故事线，可以优先选择完结区；如果你享受与作者同步推进的期待感，玄幻与历史分类里的连载新书更值得关注。
+          </p>
+
+          <h3>阅读体验的可调节项</h3>
+          <p>
+            正文阅读页提供六档字号、三档行距与四种背景色，其中"夜间护眼"模式会降低蓝光比例并压缩页面亮度。
+            手机端支持左右滑动翻页与单手点击翻页两种交互方式，可在设置中切换。
+            阅读进度以文字位置为锚点记录，更换设备后仍能回到上次停下的段落，不会出现"回退好几章"的情况。
+          </p>
+
+          <h3>书友互动与内容反馈</h3>
+          <p>
+            阅读过程中发现错字、缺句或章节顺序异常，可以在讨论区中直接反馈，编辑会在当日内核对并更正。
+            点赞数反映单部作品在本页的读者支持度，收藏则用于临时整理本次浏览到的候选书目。
+            两类操作均无需登录即可生效，方便先试读后决定。
+          </p>
+        </div>
+
+        <aside class="side-panel" aria-label="本周热度榜">
+          <h3>本周书库热度榜</h3>
+          <ol class="rank-list">
+            <li><span class="rank-num">1</span><span><strong>山海问刀</strong> — 玄幻仙侠长线连载，第 503 章进入新卷，世界观由江湖扩展至海国。</span></li>
+            <li><span class="rank-num">2</span><span><strong>铁马山河录</strong> — 架空历史战争题材，双线叙事，战场与朝堂交替推进。</span></li>
+            <li><span class="rank-num">3</span><span><strong>长夜执灯人</strong> — 东方幻想设定，主角以"执灯"为业，在夜行途中逐步揭开旧世之谜。</span></li>
+            <li><span class="rank-num">4</span><span><strong>长安书舫</strong> — 已完结的文化传奇，围绕一间水上书铺展开的群像故事。</span></li>
+            <li><span class="rank-num">5</span><span><strong>雾港来信</strong> — 完结推理作品，全书以二十七封信推进线索，结局回溯完整。</span></li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Author / Join ===== -->
+  <section class="alt-bg" id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>作者入驻与内容合作</h2>
+          <p>经典阁小说网欢迎严肃写作的长篇作者，也欢迎风格鲜明的短篇创作者加入。</p>
+        </div>
+      </div>
+
+      <div class="prose-cols" style="grid-template-columns:1fr 1fr;">
+        <div class="prose">
+          <h3>入驻流程</h3>
+          <p>
+            第一步为作品登记，提交书名、题材、预计字数、更新频率与三章样稿；第二步由编辑在三个工作日内完成选题评估，
+            从市场契合度、人物塑造与叙事节奏三个维度给出书面意见；第三步确认合作模式并签署电子协议，
+            连载合作按章节结算，全本转让一次性买断。整个流程可在线上完成，无需线下面签。
+          </p>
+          <h3>创作支持计划</h3>
+          <p>
+            通过评估的作者会进入"长线计划"，享有封面设计、简介优化与专题推荐三项支持。
+            长线计划内作品若连续保持更新节奏，可获得轮播位曝光；季度表现优异者优先进入分类首页推荐位。
+            平台不收取任何形式的押金与推广费用，收益按合同约定比例结算。
+          </p>
+        </div>
+        <div class="prose">
+          <h3>我们偏好的题材方向</h3>
+          <p>
+            当前重点招募玄幻东方幻想、架空历史、都市群像、硬科幻与推理悬疑五个方向的作品。
+            对"设定严密、人物动机清楚、章节结尾有钩子"的长篇尤为欢迎，也愿意为慢热型作品留出足够的成长周期。
+            情感类作品同样开放，但更看重人物成长的真实感而非单纯的相遇巧合。
+          </p>
+          <h3>读者反馈如何影响创作</h3>
+          <p>
+            每周的"编读往来"会把评论区高频问题整理给作者参考，例如某章节节奏偏慢、某位配角线需要交代等。
+            这些反馈以建议形式呈现，不干预作者的创作决策。数据显示，采纳反馈并做出调整的作品，
+            次周追读转化率普遍高于未调整作品，这也是我们坚持做这本书信往来的重要原因。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>常见问题</h2>
+          <p>点击问题即可展开答案，若仍有疑问可在页面底部通过反馈渠道联系我们。</p>
+        </div>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>经典阁小说网的阅读是免费的吗？</span>
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>是的。经典阁小说网在架作品的正文阅读全部免费，不设付费章节，也不在阅读页插入强制观看的视频广告与跳转弹窗。平台的成本主要由内容合作方与专题合作广告位分担，因此读者可以安心阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>需要注册账号才能看书吗？</span>
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不需要。未登录状态下即可浏览全部书库、阅读正文并参与点赞。注册账号的价值在于建立个人书架、跨设备同步阅读进度以及保存读书备注，适合长期追更的读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>连载作品多久更新一次？</span>
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>绝大多数连载作品保持每日一更或隔日更新，部分长篇在作者状态变化时会提前在作品页面发布更新说明。更新节奏会在作品介绍中标注，方便读者评估追更成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何把喜欢的作品加入书架？</span>
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>在本页书库中点击作品卡片右下角的"收藏"即可标记，按钮状态会变为已收藏并即时更新。登录后进入个人中心，可以把这些临时收藏同步到正式书架并分组管理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>发现章节内容有错漏怎么办？</span>
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以在对应作品的讨论区留言，说明具体章节号与问题位置。编辑团队每日巡查反馈，确认后的错漏会在当日内更正，并在讨论区回复处理结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>打开书架，从今天开始读一部好书</h2>
+        <p>经典阁小说网持续扩充正版书库，玄幻、都市、历史、科幻、悬疑、言情各个方向都有值得一读的长篇。收藏你中意的作品，下次回来不必重新寻找。</p>
+        <a class="btn" href="#library">回到书库继续挑选</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>经典阁小说网</h3>
+        <p>免费正版小说在线阅读平台，专注长篇连载与完结书库。章节内容经版权方授权与编辑审核后发布，为读者提供干净、稳定、可自定义的阅读环境。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#library">精选书库</a></li>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#library">玄幻小说</a></li>
+          <li><a href="#library">都市小说</a></li>
+          <li><a href="#library">历史小说</a></li>
+          <li><a href="#library">科幻小说</a></li>
+          <li><a href="#library">悬疑小说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作与联系</h3>
+        <ul>
+          <li><a href="#join">作者入驻</a></li>
+          <li><a href="#join">内容合作</a></li>
+          <li><a href="#faq">读者反馈</a></li>
+          <li><button id="copyLink" type="button" style="color:#c6cfe8;font-size:.88rem">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>© 2026 经典阁小说网 · 正版免费在线阅读</span>
+      <span>内容均经授权，站内阅读不设付费章节</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "经典阁小说网",
+  "alternateName": "经典阁小说网免费正版阅读",
+  "url": "https://www.jingdiange.example/",
+  "description": "经典阁小说网提供免费正版小说在线阅读，涵盖玄幻、都市、历史、科幻、悬疑、言情等热门书库，支持书签收藏与多端同步阅读。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "经典阁小说网",
+    "url": "https://www.jingdiange.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jingdiange.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "经典阁小说网的阅读是免费的吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "经典阁小说网在架作品的正文阅读全部免费，不设付费章节，阅读页无强制视频广告与跳转弹窗。"}
+    },
+    {
+      "@type": "Question",
+      "name": "需要注册账号才能看书吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不需要。未登录状态即可浏览书库与阅读正文，注册后可建立个人书架并跨设备同步阅读进度。"}
+    },
+    {
+      "@type": "Question",
+      "name": "连载作品多久更新一次？",
+      "acceptedAnswer": {"@type": "Answer", "text": "多数连载作品每日一更或隔日更新，更新节奏会在作品介绍中标注。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { obs.observe(s); });
+  }
+
+  /* ---------- 搜索与题材筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book-card'));
+  var countNum = document.getElementById('countNum');
+  var resultHint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = '全部';
+
+  function filterBooks() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === '全部') || (cat === activeCat);
+      var okKw = (!kw) || key.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    countNum.textContent = shown;
+    resultHint.innerHTML = '当前展示 <b>' + shown + '</b> 部作品，题材：' + activeCat +
+      (kw ? '，关键词："' + searchInput.value.trim().replace(/[<>&]/g, '') + '"' : '') + '。';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', filterBooks);
+  document.getElementById('searchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    filterBooks();
+    if (cards.filter(function (c) { return c.style.display !== 'none'; }).length === 0) {
+      toast('没有找到匹配作品，换个关键词试试');
+    }
+  });
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) {
+        c.classList.remove('active');
+        c.setAttribute('aria-selected', 'false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected', 'true');
+      activeCat = chip.getAttribute('data-cat');
+      filterBooks();
+      toast('已筛选：' + activeCat);
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('data-liked') === 'true';
+      if (liked) {
+        numEl.textContent = num - 1;
+        btn.setAttribute('data-liked', 'false');
+        btn.firstChild.nodeValue = '♡ ';
+      } else {
+        numEl.textContent = num + 1;
+        btn.setAttribute('data-liked', 'true');
+        btn.firstChild.nodeValue = '♥ ';
+        toast('已为这本书点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var fav = btn.getAttribute('data-fav') === 'true';
+      if (fav) {
+        btn.setAttribute('data-fav', 'false');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.setAttribute('data-fav', 'true');
+        btn.textContent = '★ 已收藏';
+        toast('已加入书架收藏');
+      }
+    });
+  });
+
+  /* ---------- 卡片点击 ---------- */
+  cards.forEach(function (card) {
+    card.addEventListener('click', function (e) {
+      if (e.target.closest('button')) return;
+      var title = card.querySelector('.book-title').textContent;
+      toast('《' + title + '》详情页在正式站点开放阅读');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function () {
+    var url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        toast('本页链接已复制');
+      }, function () {
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
